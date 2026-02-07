@@ -1,0 +1,33 @@
+* {
+    border: 0;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+#container {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    background-color: whitesmoke;
+    border: 20px solid chocolate;
+    width: 256px;
+    height: 256px;
+}
+
+.column {
+    box-sizing: border-box;
+    width: 64px;
+    height: 64px;
+    background-color: whitesmoke;
+    border: black solid 1px;
+    display: flex;
+}
+
