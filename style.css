@@ -8,32 +8,37 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    margin-top: 50px;
+}
+
+#newPad {
+    border: 2px solid brown;
+    border-radius: 10%;
+    margin-bottom: 20px;
 }
 
 #container {
     display: flex;
     flex-flow: column wrap;
-    justify-content: flex-start;
-    align-items: flex-start;
     background-color: whitesmoke;
-    border: 20px solid red;
-    width: 256px;
-    height: 256px;
-    margin-top: 100px;
+    border: 20px solid chocolate;
+    width: 1000px;
+    height: 1000px;
 }
 
 .column {
     box-sizing: border-box;
-    width: 32px;
-    height: 32px;
+    width: 62px;
+    height: 62px;
     background-color: whitesmoke;
     border: black solid 1px;
     display: flex;
-    transition: 3s;
+    flex: 1 1 auto;
+    transition: 2s 30s;
 }
 
 .column:hover {
-    background-color: darkslategrey;
     transition: all 0s;
+    background-color: orange;
 }
 
